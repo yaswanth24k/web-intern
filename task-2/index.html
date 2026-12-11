@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple to-do list built with HTML, CSS and vanilla JavaScript.">
+  <title>Daily Tasks | To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-icon">✓</span> daily<span>tasks.</span></a>
+      <p id="today" class="date"></p>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR PERSONAL TASK MANAGER</p>
+      <h1>Make today<br><span>count.</span></h1>
+      <p class="subtitle">A little progress each day adds up to big results.</p>
+    </section>
+
+    <section class="todo-card" aria-labelledby="list-title">
+      <div class="card-heading">
+        <div>
+          <h2 id="list-title">My tasks</h2>
+          <p id="task-summary">0 tasks remaining</p>
+        </div>
+        <span class="sparkle" aria-hidden="true">✳</span>
+      </div>
+
+      <form id="todo-form" class="add-form">
+        <label class="visually-hidden" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="What needs to be done?" maxlength="100" autocomplete="off" required>
+        <button type="submit">Add task <span>+</span></button>
+      </form>
+
+      <div class="list-toolbar">
+        <span>YOUR LIST</span>
+        <button type="button" id="clear-completed">Clear completed</button>
+      </div>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-message" class="empty-message"><span>✦</span>Your list is clear. Add a task to get started!</p>
+    </section>
+
+    <footer class="footer">
+      <span>One task at a time.</span>
+      <span>Made with HTML, CSS &amp; JavaScript</span>
+    </footer>
+  </main>
+</body>
+</html>
